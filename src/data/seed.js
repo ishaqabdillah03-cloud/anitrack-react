@@ -1,0 +1,14 @@
+// 5 anime + 5 manga contoh. Gambar opsional — kalau gagal load,
+// ItemCard otomatis menampilkan gradient + inisial judul.
+export const seedItems = [
+  { id: 'a1', title: 'Fullmetal Alchemist: Brotherhood', type: 'anime', genre: 'Action', status: 'completed', progress: 64, total: 64, rating: 10, favorite: true, imageUrl: 'https://cdn.myanimelist.net/images/anime/1208/94745.jpg', notes: 'Ending terbaik sepanjang masa.', createdAt: '2024-01-01' },
+  { id: 'a2', title: 'Steins;Gate', type: 'anime', genre: 'Sci-Fi', status: 'completed', progress: 24, total: 24, rating: 10, favorite: true, imageUrl: 'https://cdn.myanimelist.net/images/anime/5/73199.jpg', notes: 'El Psy Kongroo.', createdAt: '2024-01-02' },
+  { id: 'a3', title: 'Kimetsu no Yaiba', type: 'anime', genre: 'Action', status: 'current', progress: 18, total: 26, rating: 9, favorite: false, imageUrl: 'https://cdn.myanimelist.net/images/anime/1286/99889.jpg', notes: '', createdAt: '2024-01-03' },
+  { id: 'a4', title: 'Bocchi the Rock!', type: 'anime', genre: 'Comedy', status: 'completed', progress: 12, total: 12, rating: 9, favorite: false, imageUrl: 'https://cdn.myanimelist.net/images/anime/1448/127956.jpg', notes: '', createdAt: '2024-01-04' },
+  { id: 'a5', title: 'Sousou no Frieren', type: 'anime', genre: 'Adventure', status: 'current', progress: 10, total: 28, rating: 10, favorite: true, imageUrl: 'https://cdn.myanimelist.net/images/anime/1015/138006.jpg', notes: 'Visual & pacing luar biasa.', createdAt: '2024-01-05' },
+  { id: 'm1', title: 'Berserk', type: 'manga', genre: 'Dark Fantasy', status: 'current', progress: 120, total: 380, rating: 10, favorite: true, imageUrl: 'https://cdn.myanimelist.net/images/manga/1/157897.jpg', notes: 'Panel Miura tiada tanding.', createdAt: '2024-02-01' },
+  { id: 'm2', title: 'Chainsaw Man', type: 'manga', genre: 'Action', status: 'current', progress: 60, total: 97, rating: 9, favorite: false, imageUrl: 'https://cdn.myanimelist.net/images/manga/3/216464.jpg', notes: '', createdAt: '2024-02-02' },
+  { id: 'm3', title: 'Oyasumi Punpun', type: 'manga', genre: 'Drama', status: 'completed', progress: 147, total: 147, rating: 9, favorite: false, imageUrl: 'https://cdn.myanimelist.net/images/manga/3/104165.jpg', notes: 'Berat tapi worth it.', createdAt: '2024-02-03' },
+  { id: 'm4', title: 'Blue Lock', type: 'manga', genre: 'Sports', status: 'current', progress: 200, total: 280, rating: 8, favorite: false, imageUrl: 'https://cdn.myanimelist.net/images/manga/2/221480.jpg', notes: '', createdAt: '2024-02-04' },
+  { id: 'm5', title: 'One Piece', type: 'manga', genre: 'Adventure', status: 'current', progress: 1100, total: 1100, rating: 10, favorite: true, imageUrl: 'https://cdn.myanimelist.net/images/manga/2/253146.jpg', notes: 'Terus mengikuti.', createdAt: '2024-02-05' },
+];
