@@ -33,7 +33,7 @@ export default function About() {
           <p className="flex items-center gap-2 text-sm font-bold"><Code size={16} /> Pembuat</p>
           <p className="mt-2 text-sm text-slate-300">
             Ishaq Abdillah · Student React Vibe Coding Challenge.<br />
-            <a href="https://github.com/USERNAME/anitrack" className="text-indigo-300 underline">
+            <a href="https://github.com/ishaqabdillah03-cloud/anitrack-react" className="text-indigo-300 underline">
               Lihat repository di GitHub
             </a>
           </p>
